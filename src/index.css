@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=Dosis:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "@/styles/components.css";
+@import "tailwindcss";
+
+@theme{
+  --font-*: initial;
+  --font-dmsans: "DM Sans", "sans-serif";
+  --font-montserrat: "Montserrat", "sans-serif";
+  --color-primary: #FF7018;
+  --color-secondary: #F24D2C;
+  --color-member-primary: #F2DE2C;
+  --color-member-secondary: #54C710;
+}
+
+html,
+body,
+#root,
+.app {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-dmsans);
+  scroll-behavior: smooth;
+  background-color: rgb(255, 239, 206);
+}
+
+img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+button {
+  outline: none;
+  border: none;
+}
