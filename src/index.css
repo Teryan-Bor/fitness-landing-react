@@ -6,10 +6,11 @@
   --font-*: initial;
   --font-dmsans: "DM Sans", "sans-serif";
   --font-montserrat: "Montserrat", "sans-serif";
-  --color-primary: #FF7018;
+  --color-primary: #FFA352;
   --color-secondary: #F24D2C;
-  --color-member-primary: #F2DE2C;
-  --color-member-secondary: #54C710;
+  --color-member-primary: #FF5959;
+  --color-member-secondary: #F2542C;
+  --color-bg-primary: #FFD0BD;
 }
 
 html,
