@@ -11,7 +11,7 @@ type Props = {
 
 const CustomLink = ({section, children, onClick, activeSection}: Props) => {
   const isActive = activeSection === section;
-
+  
   return (
     <Link
       to={section}
