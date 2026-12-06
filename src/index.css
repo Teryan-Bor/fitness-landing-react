@@ -12,6 +12,10 @@
   --color-member-secondary: #F2542C;
   --color-bg-primary: #FFD0BD;
   --color-nav-bg: #ffc7d4;
+
+  --content-evolvetext: url('./assets/images/EvolveText.png');
+  --content-abstractwaves: url('./assets/images/AbstractWaves.png');
+  --content-sparkles: url('./assets/images/Sparkles.png');
   
 }
 

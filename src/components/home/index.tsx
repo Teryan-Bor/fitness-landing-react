@@ -10,7 +10,7 @@ type Props = {};
 
 const Home = (props: Props) => {
   return (
-    <section id="home" className="gap-16 bg-gray-20 py-10 md:h-full md:pb-0">
+    <section id="home" className="mt-40 gap-16 bg-gray-20 py-10 md:h-full md:pb-0">
       <div className="mx-auto w-5/6 item-center jsutify-center md:flex md:h-5/6">
         <div className="z-10 mt-32 md:basis-3/5">
           <motion.div
@@ -25,8 +25,7 @@ const Home = (props: Props) => {
             className="md:-mt-20"
           >
             <div className="relative">
-              <div className="before:absolute before:-top-20 before:-left-20 before:z-[-1] before:content-(--content-evolvetext)"
-              // style={{"--content-evolvetext": `url("${HomePageGraphic}")`}}
+              <div className="before:absolute before:-top-20 before:-left-20 before:z-[-1] before:content-evolvetext"
               >
                 <img src={HomePageText} alt="home-page" />
               </div>
