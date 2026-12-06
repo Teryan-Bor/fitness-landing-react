@@ -2,12 +2,17 @@ import React from 'react';
 import {motion} from "framer-motion";
 import { type BenefitType } from '@/types/type';
 import ActionButton from '@/utils/ActionButton';
+import { baseMotion, slideLeft, slideRight, slideUp, withDelay } from "@/utils/motionPresets";
 
-type BenefitProps = BenefitType;
+type BenefitProps = BenefitType & {index: number};
 
-const Benefit = ({icon, title, description}: BenefitProps) => {
+const Benefit = ({icon, title, description, index}: BenefitProps) => {
   return (
-    <motion.div className='mt-5 rounded-md border-2 border-gray-100 px-5 py-16 text-center flex flex-col justify-between '>
+    <motion.div
+      {...baseMotion}
+      variants={slideUp}
+      transition={withDelay(index)}
+      className='mt-5 rounded-md border-2 border-gray-100 px-5 py-16 text-center flex flex-col justify-between '>
       <div className='mb-4 flex justify-center'>
         <div className='rounded-full border-2 border-gray-100 bg-amber-100 p-4'>
           {icon}

@@ -41,3 +41,28 @@ button {
   outline: none;
   border: none;
 }
+
+#ourclasses {
+  --swiper-navigation-color: rgb(0, 136, 255);
+  --swiper-pagination-color: #ff616a;
+}
+
+#ourclasses .swiper {
+  padding-bottom: 50px;
+}
+
+#ourclasses .swiper-pagination-bullet-active {
+  background: #ff616a;
+}
+
+#ourclasses .swiper-button-next::after,
+#ourclasses .swiper-button-prev::after {
+  font-weight: 900;
+}
+
+@media (max-width: 1124px) {
+  #ourclasses .swiper-button-next,
+  #ourclasses .swiper-button-prev {
+    display: none;
+  }
+}

@@ -1,6 +1,7 @@
 import Navbar from "./components/navbar"
 import Home from "@/components/home";
 import Benefits from "./components/benefits";
+import OurClasses from "./components/ourClasses";
 
 function App() {
 
@@ -9,6 +10,7 @@ function App() {
       <Navbar />
       <Home />
       <Benefits />
+      <OurClasses />
     </div>
   )
 }
