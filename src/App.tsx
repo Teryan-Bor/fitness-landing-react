@@ -4,6 +4,7 @@ import Benefits from "./components/benefits";
 import OurClasses from "./components/ourClasses";
 import ConctactUs from "./components/contact";
 import Footer from "./components/footer";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
       <OurClasses />
       <ConctactUs />
       <Footer />
+      <ScrollToTop />
     </div>
   )
 }

@@ -10,7 +10,7 @@ type Props = {
 };
 
 const ActionButton = ({ children, to, variant, className }: Props) => {
-  const baseStyle = "animate rounded-md px-10 py-2 cursor-pointer";
+  const baseStyle = "animate rounded-md cursor-pointer px-6 py-1 md:px-10 md:py-2 text-sm sm:text-base whitespace-nowrap";
   const linkStyle =
     className ||
     `${baseStyle} text-black bg-member-primary hover:bg-member-secondary hover:text-amber-50`;
