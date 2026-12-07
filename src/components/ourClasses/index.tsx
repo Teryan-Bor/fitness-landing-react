@@ -4,9 +4,7 @@ import Heading from '@/utils/Heading';
 import ClassesSlider from './ClassesSlider';
 import { baseMotion, slideLeft} from "@/utils/motionPresets";
 
-type Props = {}
-
-const OurClasses = (props: Props) => {
+const OurClasses = () => {
   return (
     <section id='ourclasses' className='w-full bg-amber-50 py-40'>
       <div className='mx-auto w-5/6'>

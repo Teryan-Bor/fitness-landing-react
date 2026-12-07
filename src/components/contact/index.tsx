@@ -9,9 +9,7 @@ import Heading from "@/utils/Heading";
 import {
   baseMotion,
   slideLeft,
-  slideRight,
-  slideUp,
-  withDelay,
+  slideRight
 } from "@/utils/motionPresets";
 
 const BASEURL = "https://formsubmit.co/ajax/";

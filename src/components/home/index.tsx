@@ -1,13 +1,9 @@
 import ActionButton from "@/utils/ActionButton";
-import React from "react";
-import { Link } from "react-scroll";
 import { motion } from "framer-motion";
 import { sponsorImages } from "@/utils/sponsorImages";
 import HomePageText from "@/assets/images/HomePageText.png";
 import HomePageGraphic from "@/assets/images/HomePageGraphic.png";
 import { baseMotion, slideLeft, slideRight, slideUp, withDelay } from "@/utils/motionPresets";
-
-type Props = {};
 
 const Home = () => {
   return (
