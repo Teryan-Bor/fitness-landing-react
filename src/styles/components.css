@@ -5,3 +5,7 @@
 .animate {
   @apply transition-all duration-500 ease-in;
 }
+
+.baseStyles {
+  @apply mb-5 w-full rounded-lg bg-member-primary px-5 py-3 placeholder-white text-white;
+}

@@ -4,7 +4,6 @@ import Heading from '@/utils/Heading';
 import ClassesSlider from './ClassesSlider';
 import { baseMotion, slideLeft} from "@/utils/motionPresets";
 
-
 type Props = {}
 
 const OurClasses = (props: Props) => {

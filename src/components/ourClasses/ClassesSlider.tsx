@@ -9,10 +9,7 @@ import { classesData } from '@/utils/classesData';
 import { type ClassType } from '@/types/type';
 import ClassCard from './ClassCard';
 
-
-type Props = {}
-
-const ClassesSlider = (props: Props) => {
+const ClassesSlider = () => {
   return (
     <Swiper
       modules={[Navigation, Pagination]}

@@ -2,6 +2,7 @@ import Navbar from "./components/navbar"
 import Home from "@/components/home";
 import Benefits from "./components/benefits";
 import OurClasses from "./components/ourClasses";
+import ConctactUs from "./components/contact";
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
       <Home />
       <Benefits />
       <OurClasses />
+      <ConctactUs />
     </div>
   )
 }
