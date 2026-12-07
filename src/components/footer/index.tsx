@@ -2,9 +2,9 @@ import Logo from "@/assets/images/Logo.png";
 import { footerLinks } from "@/utils/footerLinks";
 import { Link } from "react-scroll";
 import { motion } from "framer-motion";
-import { baseMotion, slideLeft, slideRight, slideUp, withDelay } from "@/utils/motionPresets";
+import { baseMotion, slideLeft, slideRight, withDelay } from "@/utils/motionPresets";
 
-const Footer = (props: Props) => {
+const Footer = () => {
   return (
     <footer className="bg-pink-300 py-16">
       <div className="mx-auto w-5/6 flex flex-col gap-16 md:flex-row md:justify-between">
