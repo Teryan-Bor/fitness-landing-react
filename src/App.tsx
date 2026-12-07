@@ -3,6 +3,7 @@ import Home from "@/components/home";
 import Benefits from "./components/benefits";
 import OurClasses from "./components/ourClasses";
 import ConctactUs from "./components/contact";
+import Footer from "./components/footer";
 
 function App() {
 
@@ -13,6 +14,7 @@ function App() {
       <Benefits />
       <OurClasses />
       <ConctactUs />
+      <Footer />
     </div>
   )
 }
